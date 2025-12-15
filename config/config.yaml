@@ -1,0 +1,14 @@
+project:
+  name: "bike-demand-prediction"
+  version: "0.1.0"
+  description: "MLOps project to predict bike rentals"
+
+data:
+  raw_file_path: "data/raw/bikes.csv"
+  processed_dir: "data/processed/"
+  
+model:
+  target_col: "Rented Bike Count"
+  test_size: 0.2
+  random_state: 42
+  experiment_name: "baseline_experiment"
